@@ -1,13 +1,13 @@
 # Dépendances d'exécution de l'API, versions figées (Dependabot propose les mises à jour).
-fastapi==0.141.1
+fastapi==0.165.0
 uvicorn[standard]==0.54.0
-sqlalchemy==2.1.1
-alembic==1.20.0
-psycopg[binary]==3.3.6
-pydantic==2.13.5
-pydantic-settings==2.15.0
+sqlalchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9
+pydantic==2.14.4
+pydantic-settings==2.16.3
 # J6 : connexion du staff (jetons signés, appels à Google)
 pyjwt[crypto]==2.15.1
-httpx==0.28.1
+httpx==0.29.0
 # v1.1 : rapport Excel du pilotage (écriture seulement)
 openpyxl==3.1.5
